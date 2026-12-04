@@ -38,6 +38,7 @@ nav .wrap{display:flex;gap:18px;overflow-x:auto;white-space:nowrap}nav a{color:#
 .vm{margin-top:24px;align-items:stretch}.vm .map{margin-top:0;display:flex;flex-direction:column}.vm .map iframe{flex:1;height:auto;min-height:260px}.sub{margin:36px 0 14px}
 .hero .tag{font-size:clamp(22px,3vw,32px);font-weight:800;color:#fff;letter-spacing:.5px;margin-top:4px}.ico{width:76px;height:76px;border-radius:20px;background:linear-gradient(135deg,var(--blue),var(--navy));display:grid;place-items:center;margin-bottom:16px}.ico svg{width:48px;height:48px;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}#ask .card{padding:28px 24px}
 .hall{margin-top:32px}.hall img{aspect-ratio:4/3}
+.ppl{align-items:stretch}.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 20px}.kpi div{background:var(--light);border-radius:12px;padding:12px 10px;text-align:center}.kpi b{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:800;color:var(--blue);line-height:1.2}.kpi span{font-size:13px;color:var(--gray);font-weight:700}.ct{font-weight:700;color:var(--navy);font-size:15px;margin:0 0 8px}.bars{display:grid;gap:6px}.bar{display:grid;grid-template-columns:76px 1fr 52px;align-items:center;gap:10px;padding:3px 4px;border-radius:6px;cursor:default;outline:none}.bar:hover,.bar:focus{background:var(--light)}.bl{font-size:14px;color:var(--ink);font-weight:700}.bt{height:16px}.bt i{display:block;height:100%;background:var(--blue);border-radius:0 4px 4px 0}.bv{font-size:14px;color:var(--ink);font-weight:700;text-align:right;font-variant-numeric:tabular-nums}.ins{font-size:15px;color:var(--gray);margin:12px 0 18px;line-height:1.7}.pps{display:grid;grid-template-columns:1fr 1fr;gap:10px;border-top:1px solid var(--line);padding-top:18px}.pp{display:flex;gap:10px;align-items:flex-start}.pp b{display:block;color:var(--navy);font-size:15px}.pp span{font-size:13.5px;color:var(--gray);line-height:1.55;display:block}.pico{flex:none;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--navy));display:grid;place-items:center}.pico svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.bench{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px;background:var(--navy);border-radius:14px;padding:24px}.bench div{text-align:center}.bench b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:800;color:#B5E86A;line-height:1.2}.bench span{color:#DCE8F5;font-size:14px;font-weight:700}.bench .src{grid-column:1/-1;color:#9FB3CC;margin:0;text-align:center;font-size:13px}.tip{position:fixed;pointer-events:none;background:var(--navy);color:#fff;font-size:13px;font-weight:700;padding:6px 10px;border-radius:8px;opacity:0;transition:opacity .12s;z-index:20;white-space:nowrap}@media(max-width:760px){.pps{grid-template-columns:1fr}.bench{grid-template-columns:1fr}.kpi{gap:6px}}
 footer{background:var(--navy);color:#F3F7FC;padding:72px 0;text-align:center}footer h2{color:#fff}footer a{color:#8FD0FF}
 @media(max-width:760px){.grid2,.mode,.videos,.steps,.hero .two{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}section{padding:52px 0}}
 </style></head><body>
@@ -76,11 +77,42 @@ footer{background:var(--navy);color:#F3F7FC;padding:72px 0;text-align:center}foo
 <div class="grid2 vm"><div class="video"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/Xku4GAyDgAk" title="臺北市公館運動館｜場館宣傳片《運動無邊界，啟動新未來》" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="vt">臺北市公館運動館｜場館宣傳片《運動無邊界，啟動新未來》</p></div><div class="map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.643702339762!2d121.5330605!3d25.0122201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442a9cbd78abccb%3A0x9e5c34ff398aa76d!2z6IGv5paw6auU6IKyLeiHuuWMl-W4guWFrOmkqOmBi-WLlemkqA!5e0!3m2!1szh-TW!2stw!4v1796348379866!5m2!1szh-TW!2stw" title="臺北市公館運動館 Google 地圖" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>臺北市公館運動館<a href="https://maps.app.goo.gl/m6xVZ6DGm3TraNRB7" target="_blank" rel="noopener">在 Google 地圖開啟 →</a></p></div></div>
 </div></section>
 <section id="people"><div class="wrap">
-<p class="kick">來客與客群</p><h2>場館人流</h2>
-<div class="grid2">
-<div class="card"><h3>桃園市南區青少年活動中心</h3><p><span class="num">約 30 萬</span> <span class="unit">人次／年</span></p><p class="src">依 112 年場館使用統計推估</p><div class="chips"><span class="chip">青少年與學生</span><span class="chip">親子家庭</span><span class="chip">在地社區居民</span><span class="chip">銀髮族</span></div></div>
-<div class="card"><h3>臺北市公館運動館</h3><p><span class="num">28 萬</span> <span class="unit">人次／年（預計）</span></p><p class="src">依臺北自來水事業處工程總隊公布之整建計畫</p><div class="chips"><span class="chip">臺大、師大學生</span><span class="chip">公館商圈上班族</span><span class="chip">電競與科技運動玩家</span><span class="chip">親子家庭</span><span class="chip">銀髮族</span></div></div>
-</div></div></section>
+<p class="kick">來客與客群</p><h2>場館人流與客群輪廓</h2>
+<div class="grid2 ppl">
+<div class="card">
+<h3>桃園市南區青少年活動中心</h3>
+<div class="kpi"><div><b>約 30 萬</b><span>人次／年</span></div><div><b>約 820</b><span>日均人次</span></div><div><b>97.5 萬</b><span>服務圈人口</span></div></div>
+<p class="ct">服務圈人口年齡結構｜中壢・平鎮・楊梅・龍潭</p>
+<div class="bars" role="img" aria-label="南桃園四區 人口年齡結構"><div class="bar" tabindex="0" data-tip="南桃園四區｜0–11 歲：94,926 人（9.7%）"><span class="bl">0–11 歲</span><span class="bt"><i style="width:27.7%"></i></span><span class="bv">9.7%</span></div><div class="bar" tabindex="0" data-tip="南桃園四區｜12–24 歲：122,727 人（12.6%）"><span class="bl">12–24 歲</span><span class="bt"><i style="width:36.0%"></i></span><span class="bv">12.6%</span></div><div class="bar" tabindex="0" data-tip="南桃園四區｜25–44 歲：289,395 人（29.7%）"><span class="bl">25–44 歲</span><span class="bt"><i style="width:84.9%"></i></span><span class="bv">29.7%</span></div><div class="bar" tabindex="0" data-tip="南桃園四區｜45–64 歲：296,287 人（30.4%）"><span class="bl">45–64 歲</span><span class="bt"><i style="width:86.9%"></i></span><span class="bv">30.4%</span></div><div class="bar" tabindex="0" data-tip="南桃園四區｜65 歲以上：171,931 人（17.6%）"><span class="bl">65 歲以上</span><span class="bt"><i style="width:50.3%"></i></span><span class="bv">17.6%</span></div></div>
+<p class="ins">青壯與中壯年（25–64 歲）占 60%，是家庭消費與親子客群的主力；12–24 歲青少年約 12.3 萬人，為場館核心服務對象。</p>
+<div class="pps">
+<div class="pp"><span class="pico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="3"/><path d="M7 21v-5a5 5 0 0 1 10 0v5"/><path d="M4 12l3 2M20 12l-3 2"/></svg></span><div><b>青少年與學生</b><span>12–24 歲，擊劍、舞蹈與營隊的核心客群</span></div></div>
+<div class="pp"><span class="pico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="6" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M4 20v-5a4 4 0 0 1 8 0v5"/><path d="M13.5 20v-3.5a3 3 0 0 1 6 0V20"/></svg></span><div><b>親子家庭</b><span>兒童游泳、親子課程、寒暑假營隊</span></div></div>
+<div class="pp"><span class="pico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M3 13h18"/></svg></span><div><b>在地上班族</b><span>下班後健身房、飛輪與團體課程</span></div></div>
+<div class="pp"><span class="pico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="5" r="2.5"/><path d="M11 8v6l-3 7M11 14l3 7"/><path d="M8 11l3-1 3 2"/><path d="M17 12v9"/></svg></span><div><b>樂齡族群</b><span>溫水游泳池、樂齡課程與運動檢測</span></div></div>
+</div></div>
+<div class="card">
+<h3>臺北市公館運動館</h3>
+<div class="kpi"><div><b>28 萬</b><span>人次／年（預計）</span></div><div><b>約 770</b><span>日均人次</span></div><div><b>67.4 萬</b><span>服務圈人口</span></div></div>
+<p class="ct">服務圈人口年齡結構｜中正・大安・文山</p>
+<div class="bars" role="img" aria-label="公館三區 人口年齡結構"><div class="bar" tabindex="0" data-tip="公館三區｜0–11 歲：65,470 人（9.7%）"><span class="bl">0–11 歲</span><span class="bt"><i style="width:27.7%"></i></span><span class="bv">9.7%</span></div><div class="bar" tabindex="0" data-tip="公館三區｜12–24 歲：77,781 人（11.5%）"><span class="bl">12–24 歲</span><span class="bt"><i style="width:32.9%"></i></span><span class="bv">11.5%</span></div><div class="bar" tabindex="0" data-tip="公館三區｜25–44 歲：160,725 人（23.8%）"><span class="bl">25–44 歲</span><span class="bt"><i style="width:68.0%"></i></span><span class="bv">23.8%</span></div><div class="bar" tabindex="0" data-tip="公館三區｜45–64 歲：202,873 人（30.1%）"><span class="bl">45–64 歲</span><span class="bt"><i style="width:86.0%"></i></span><span class="bv">30.1%</span></div><div class="bar" tabindex="0" data-tip="公館三區｜65 歲以上：167,263 人（24.8%）"><span class="bl">65 歲以上</span><span class="bt"><i style="width:70.9%"></i></span><span class="bv">24.8%</span></div></div>
+<p class="ins">65 歲以上占 24.8%，樂齡族群比例高；另有臺大、師大、臺科大約 6.4 萬名在學學生，多數未設籍於本區，未計入上方人口。</p>
+<div class="pps">
+<div class="pp"><span class="pico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg></span><div><b>大學生</b><span>臺大、師大、臺科大約 6.4 萬名學生</span></div></div>
+<div class="pp"><span class="pico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M3 13h18"/></svg></span><div><b>公館商圈上班族</b><span>平日晚間健身、虛擬運動體驗</span></div></div>
+<div class="pp"><span class="pico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/></svg></span><div><b>電競與科技運動玩家</b><span>4F 虛擬賽場、賽車模擬器、電競基地</span></div></div>
+<div class="pp"><span class="pico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="5" r="2.5"/><path d="M11 8v6l-3 7M11 14l3 7"/><path d="M8 11l3-1 3 2"/><path d="M17 12v9"/></svg></span><div><b>親子與樂齡族群</b><span>25 公尺溫水游泳池、AI 運動檢測</span></div></div>
+</div></div>
+</div>
+<div class="bench">
+<div><b>83.3%</b><span>13 歲以上國人有參與運動</span></div>
+<div><b>35.6%</b><span>規律運動人口，十年新高</span></div>
+<div><b>6.4 萬</b><span>公館周邊三校在學學生</span></div>
+<p class="src">國人運動資料：運動部《2025 運動現況調查》</p>
+</div>
+<p class="src" style="margin-top:16px">資料來源：人口為桃園市政府、臺北市政府民政局 115 年 10 月各區人口數按年齡分（戶籍人口）；學生數為教育部 114 學年大專校院校別學生數；南青年來客依 112 年場館使用統計推估，公館依臺北自來水事業處工程總隊整建計畫；日均人次以 365 天換算。</p>
+<div class="tip" id="tip" role="tooltip"></div>
+</div></section>
 <section id="media" class="alt"><div class="wrap">
 <p class="kick">開幕聲量</p><h2>媒體露出</h2>
 <div class="tot">
@@ -141,4 +173,5 @@ footer{background:var(--navy);color:#F3F7FC;padding:72px 0;text-align:center}foo
 <p>合作請洽：Luke　手機 <a href="tel:0921914355">0921-914355</a></p>
 <p>Email <a href="mailto:luke.liu@landseedsports.com">luke.liu@landseedsports.com</a></p>
 </div></footer>
+<script>(function(){var t=document.getElementById("tip");if(!t)return;function show(e,el){t.textContent=el.getAttribute("data-tip");t.style.opacity=1;var r=el.getBoundingClientRect(),x=e&&e.clientX?e.clientX:r.left+r.width/2,y=e&&e.clientY?e.clientY:r.top;t.style.left=Math.min(x+12,innerWidth-t.offsetWidth-8)+"px";t.style.top=(y-40)+"px";}document.querySelectorAll(".bar[data-tip]").forEach(function(el){el.addEventListener("mousemove",function(e){show(e,el)});el.addEventListener("focus",function(){show(null,el)});el.addEventListener("mouseleave",function(){t.style.opacity=0});el.addEventListener("blur",function(){t.style.opacity=0});});})();</script>
 </body></html>
